@@ -20,23 +20,28 @@ Race-condition-safe backend for high-volume food delivery order dispatch, signed
    npm install
 
 2. Configure environment variables (.env):
-PORT=3000
-NODE_ENV=development
-JWT_SECRET=your_jwt_secret
-DATABASE_URL=postgresql://[...pooler.supabase.com:6543/postgres?sslmode=require](https://...pooler.supabase.com:6543/postgres?sslmode=require)
-REDIS_URL=rediss://default:<token>@<host>.upstash.io:6379
-WEBHOOK_SECRET=whsec_aiopen_r2_test
-ENABLE_EVAL_HOOKS=true
+   ```bash
+   PORT=3000
+   NODE_ENV=development
+   JWT_SECRET=your_jwt_secret
+   DATABASE_URL=postgresql://[...pooler.supabase.com:6543/postgres?sslmode=require](https://...pooler.supabase.com:6543/postgres?sslmode=require)
+   REDIS_URL=rediss://default:<token>@<host>.upstash.io:6379
+   WEBHOOK_SECRET=whsec_aiopen_r2_test
+   ENABLE_EVAL_HOOKS=true
+
 
 3. Apply database schema:
-Run src/db/schema.sql inside the Supabase SQL Editor. 
+   ```bash
+   Run src/db/schema.sql inside the Supabase SQL Editor. 
 
-4. Start in development mode:
-Start in development mode:
+4. Start in development mode 
+   ```bash
+   npm run dev
 
 5. Build and run for production:
-npm run build
-npm start
+   ```bash
+   npm run build
+   npm start
 
 ## Key Endpoints
 - GET /health — DB & Redis health check
