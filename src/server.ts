@@ -45,6 +45,14 @@ const openApiSpec = {
     "/api/support/ask": { post: { summary: "Grounded AI order support" } },
   },
 };
+app.get("/", (_req, res) => {
+  res.json({
+    service: "tomato-live",
+    status: "ok",
+    health: "/health",
+    docs: "/docs",
+  });
+});
 
 app.get("/health", async (_req, res) => {
   try {
