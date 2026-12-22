@@ -13,6 +13,15 @@ Race-condition-safe backend for high-volume food delivery order dispatch, signed
 - **Grounded AI Support:** Order/delay lookup endpoint (`POST /api/support/ask`) backed by live DB state.
 - **API Docs:** Interactive OpenAPI/Swagger UI at `/docs`.
 
+## Live Deployment
+
+- **Base URL:** https://tomato-live-em9p.onrender.com
+- **Health Check:** https://tomato-live-em9p.onrender.com/health
+- **API Docs (Swagger):** https://tomato-live-em9p.onrender.com/docs
+
+> Note: Hosted on Render's free tier, so the first request after inactivity may take 30–60 seconds to wake up.
+
+
 ## Setup
 
 1. Install dependencies:
