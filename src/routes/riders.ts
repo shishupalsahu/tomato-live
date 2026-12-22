@@ -26,7 +26,7 @@ ridersRouter.post("/:id/location", requireAuth, requireRole("rider", "admin"), a
 
     const { lat, lng } = parsed.data;
 
-    await redis.geoadd("riders:geo", lng, lat, id);
+   await (redis as any).geoadd("riders:geo", lng, lat, id);
     await redis.set(`rider:online:${id}`, "1", "EX", 60);
 
     await pool.query(
